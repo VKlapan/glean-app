@@ -1,0 +1,24 @@
+{
+  "name": "glean",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc",
+    "start": "ts-node -r dotenv/config src/index.ts",
+    "dev": "ts-node -r dotenv/config --watch src/index.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "@gleanwork/api-client": "^0.14.19",
+    "dotenv": "^17.4.2"
+  }
+}
