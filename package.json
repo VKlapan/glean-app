@@ -4,10 +4,10 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "build": "tsc",
-    "start": "ts-node -r dotenv/config src/index.ts",
-    "dev": "ts-node -r dotenv/config --watch src/index.ts"
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "index-file": "ts-node -r dotenv/config src/index.ts"
   },
   "keywords": [],
   "author": "",
@@ -19,6 +19,11 @@
   },
   "dependencies": {
     "@gleanwork/api-client": "^0.14.19",
-    "dotenv": "^17.4.2"
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "dotenv": "^17.4.2",
+    "next": "^16.2.4",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5"
   }
 }
