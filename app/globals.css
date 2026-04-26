@@ -32,6 +32,22 @@ nav a:hover {
   text-decoration: underline;
 }
 
+.nav-section-label {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #9ca3af;
+  margin-right: -8px;
+}
+
+.nav-divider {
+  width: 1px;
+  height: 20px;
+  background: #e5e7eb;
+  margin: 0 4px;
+}
+
 main {
   max-width: 900px;
   margin: 40px auto;

@@ -27,6 +27,11 @@ export const glean = new Glean({
   serverURL: process.env.GLEAN_SERVER_URL ?? "",
 });
 
+export const gleanClient = new Glean({
+  apiToken: process.env.GLEAN_CLIENT_API_TOKEN ?? "",
+  serverURL: process.env.GLEAN_SERVER_URL ?? "",
+});
+
 const TEXT_EXTENSIONS = [".txt", ".md", ".html", ".htm", ".csv", ".json", ".xml"];
 
 export async function ensureDatasource() {
@@ -35,7 +40,7 @@ export async function ensureDatasource() {
     displayName: "Local Files",
     datasourceCategory: "PUBLISHED_CONTENT",
     urlRegex: "file://.*",
-    isTestDatasource: true,
+    isTestDatasource: false,
   });
 }
 
